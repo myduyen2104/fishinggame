@@ -1,0 +1,11 @@
+{
+    "name": "antigravity/game-cau-ca",
+    "description": "Game đánh bài Câu cá 52 lá",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}

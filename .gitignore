@@ -1,0 +1,8 @@
+/vendor
+/database/*.sqlite
+/database/*.db
+.env
+.DS_Store
+/brain
+/artifacts
+.claude/

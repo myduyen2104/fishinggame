@@ -1,0 +1,59 @@
+<svg width="200" height="280" viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+
+  <style>
+    :root {
+      --card-bg: #ffffff;
+      --card-border: #111111;
+      --suit-color: #e00000;
+      --text-color: #e00000;
+    }
+
+    .card-value {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 68px;
+      font-weight: 700;
+      fill: #e00000;
+      dominant-baseline: hanging;
+      text-anchor: middle;
+    }
+
+    .corner-suit {
+      fill: #e00000;
+    }
+
+    .center-suit {
+      fill: #e00000;
+    }
+  </style>
+
+  <!-- Nền lá bài, không bo góc -->
+  <rect x="0" y="0" width="200" height="280" fill="#ffffff"/>
+
+  <!-- Định nghĩa 4 chất -->
+  <defs>
+    <!-- Cơ -->
+    <path id="heart" d="M0 -34 C-42 -76 -92 -34 -52 16 L0 76 L52 16 C92 -34 42 -76 0 -34 Z"/>
+
+    <!-- Rô -->
+    <path id="diamond" d="M0 -70 L55 0 L0 70 L-55 0 Z"/>
+
+    <!-- Chuồn -->
+    <path id="club" d="M0 -52 C-28 -52 -42 -18 -20 0 C-55 -5 -64 42 -25 48 C-15 50 -6 44 0 36 C6 44 15 50 25 48 C64 42 55 -5 20 0 C42 -18 28 -52 0 -52 Z M-12 42 L12 42 L22 78 L-22 78 Z"/>
+
+    <!-- Bích -->
+    <path id="spade" d="M0 -78 C-54 -22 -78 8 -68 42 C-60 68 -25 68 -8 46 C-10 58 -16 70 -26 82 L26 82 C16 70 10 58 8 46 C25 68 60 68 68 42 C78 8 54 -22 0 -78 Z"/>
+  </defs>
+
+  <!-- Góc trên trái: tên lá bài -->
+  <text class="card-value" x="42" y="20">Q</text>
+  <!-- <use href="#diamond" class="corner-suit" transform="translate(42 108) scale(0.22)"/> -->
+
+  <!-- Chất ở giữa: chỉ vẽ 1 biểu tượng -->
+  <use href="#diamond" class="center-suit" transform="translate(100 145) scale(0.82)"/>
+
+  <!-- Góc dưới phải: xoay ngược 180 độ -->
+  <g transform="rotate(180 100 140)">
+    <text class="card-value" x="42" y="20">Q</text>
+    <!-- <use href="#diamond" class="corner-suit" transform="translate(42 108) scale(0.22)"/> -->
+  </g>
+</svg>
